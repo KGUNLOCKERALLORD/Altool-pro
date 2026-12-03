@@ -14,12 +14,12 @@
     "welcome_title": "مرحباً بك في أداة AL TOOL PRO V1.0",
     "welcome_message": "تطوير: KG UNLOCKER ALLORD\nالأداة مجانية بالكامل لدعم جميع الفنيين.\nيرجى دعمنا بالاشتراك في قنواتنا الرسمية لضمان استمرار التحديثات المجانية!",
     "auto_open_tiktok_on_start": true,
-    "tiktok_redirect_url": "tiktok.com/@allord157"
+    "tiktok_redirect_url": "https://tiktok.com"
   },
   "social_and_support": {
     "whatsapp_number": "+96179107838",
     "whatsapp_direct_link": "https://wa.me",
-    "tiktok": "https://tiktok.com",
+    "tiktok": "https://tiktok.com/@allord157",
     "telegram": "https://t.me/kgunlockerallord",
     "youtube": "https://www.youtube.com/@KgunlockerAllord",
     "facebook": "https://facebook.com"
